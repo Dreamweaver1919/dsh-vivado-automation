@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Vivado automation",
+    "description": "Persistent Vivado sessions for the agent: start headless or GUI Vivado, run Tcl scripts, and close sessions safely. Round 1 provides the session layer for the planned Vivado flow stages (project, simulation, synthesis, implementation)."
+  }
+}

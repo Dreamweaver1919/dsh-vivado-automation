@@ -1,0 +1,23 @@
+# development and local run artifacts
+node_modules/
+dev-test/smoke-prj*/
+dev-test/validation-assets/
+.Xil/
+clockInfo.txt
+xvlog.pb
+*.jou
+*.log
+*.fst
+*.wdb
+*.pb
+
+# vivado project outputs
+vivado-projects/
+*.xpr
+*.bit
+*.rpt
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/

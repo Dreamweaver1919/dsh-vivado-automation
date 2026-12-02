@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Vivado 自动化",
+    "description": "为智能体提供常驻 Vivado 会话：启动 headless/GUI Vivado、执行 Tcl 脚本、安全关闭会话。第一轮提供会话层，为后续流程阶段（工程、仿真、综合、实现）预留接口。"
+  }
+}

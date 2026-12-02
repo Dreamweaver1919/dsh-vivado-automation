@@ -1,0 +1,32 @@
+{
+  "name": "dsh-vivado-automation",
+  "version": "0.2.0",
+  "description": "Persistent Vivado sessions and the Vivado stage workflow for DeepSeek Harness: project, simulation, synthesis, implementation, and reports.",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./session.js",
+    "./flow": "./flow.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./flow/locale/*.json": "./flow/locale/*.json",
+    "./flow/icon": "./icon.svg"
+  },
+  "files": [
+    "session.js",
+    "flow.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "flow/locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

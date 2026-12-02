@@ -1,0 +1,11 @@
+# Bundle patch for dsh-vivado-automation.
+# vivado-session: session layer (start/run_tcl/close + vivado.sessions service).
+# vivado-flow: stage workflow (project/simulate/synthesize/implement + flow tools
+# + the vivado-flow skill); hard-depends on the vivado.sessions service.
+- insert:
+    - id: vivado-session
+      name: 'dsh-vivado-automation'
+      config: {}
+    - id: vivado-flow
+      name: 'dsh-vivado-automation/flow'
+      config: {}

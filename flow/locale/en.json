@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Vivado flow",
+    "description": "Vivado stage workflow for the agent: project, behavioral simulation, synthesis, implementation with bitstream, flow status, and report retrieval."
+  }
+}
